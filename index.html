@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Software Engineering MCQ Practice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Software Engineering MCQ Practice Test</h1>
+            <div id="progress-info" class="hidden">
+                <span id="question-counter">Question 1 of 20</span>
+                <span id="score-display">Score: 0/0</span>
+            </div>
+        </header>
+
+        <div id="welcome-screen" class="screen">
+            <div class="welcome-box">
+                <h2>Welcome to SE MCQ Practice</h2>
+                <p>This test contains 20 randomly selected multiple-choice questions.</p>
+                <p>Click "Start Test" to begin!</p>
+                <button id="start-btn" class="btn btn-primary">Start Test</button>
+            </div>
+        </div>
+
+        <div id="quiz-screen" class="screen hidden">
+            <div class="question-box">
+                <h2 id="question-text"></h2>
+                <div id="options-container"></div>
+                <div id="feedback" class="hidden"></div>
+                <div class="button-group">
+                    <button id="next-btn" class="btn btn-secondary hidden">Next Question</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="result-screen" class="screen hidden">
+            <div class="result-box">
+                <h2>Test Completed!</h2>
+                <div id="final-score"></div>
+                <div id="performance-message"></div>
+                <button id="restart-btn" class="btn btn-primary">Take Another Test</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="questions.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
